@@ -2,4 +2,7 @@
   <p> ꒰⁐⁐⁐⁐୨୧⁐⁐⁐⁐꒱ </p>
   <p> only use Mrs. Sega unless we're close. Lucille or Lance is also fine </p>
   <p> she/he/it pronouns　　<img src="https://i.postimg.cc/VvVzWGLr/dak3xt.gif" width="20" height="20">　　aroacespec lesbian </p>
+  <p> huge sonic and the black knight fan, I also enjoy exes quite a bit along with many other interests. </p>
+  <p> c+h is fine, i'm also fine with people befriending me im just awkward.　　☏　　lego/sonic area</p>
+  <p> ꒰⁐⁐⁐⁐୨୧⁐⁐⁐⁐꒱ </p>
 </div>
