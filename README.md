@@ -1,5 +1,5 @@
 <img align="left" width="200" src="https://i.postimg.cc/LsQ1g3P6/HZEBb-GMWAAA6Czu-Photoroom.png"> <div align="center">
   <p> ꒰⁐⁐⁐⁐୨୧⁐⁐⁐⁐꒱ </p>
   <p> only use Mrs. Sega unless we're close. Lucille or Lance is also fine </p>
+  <p> she/he/it pronouns  ![](https://i.postimg.cc/WtRQnXtx/pink.gif =20x20)</p>
 </div>
-<img align="right" width="30" src="https://i.postimg.cc/WtRQnXtx/pink.gif">
