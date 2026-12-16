@@ -6,3 +6,11 @@
   <p> c+h is fine, i'm also fine with people befriending me im just awkward.　　☏　　lego/sonic area</p>
   <p> ꒰⁐⁐⁐⁐୨୧⁐⁐⁐⁐꒱ </p>
 </div>
+<div align="center">
+<details>
+<summary>Extra info.</summary>
+<p>secondary account is : @notmissionready.</p>
+  <p>i'm usually offtab, I also do not play frequently and am slowly getting back into ponytown.</p>
+  <p>sonic is my main interest and will probably be spoken about more, but I also like many other things ♥︎</p>
+</details>
+</div>
