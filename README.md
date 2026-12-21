@@ -2,7 +2,10 @@
   <img width="500" src="https://i.postimg.cc/CKjGbW5g/image.png">
 </p>
 <p align="center">
-wip
+My name is Excalibur or Lucille, though I don't mind being called other things.
+I am usually only in the sonic area or with friends, please feel free to c+h
+worlds most annoying sonic and the black knight fan ♥
+I am a multishipper I like most sonic ships. If you aren't comfortable with the ships I enjoy just block/ignore me. ^_^
 </p>
 
 <img align="right" width="90" src="https://i.postimg.cc/rwpnqyf4/tumblr-c1ed488f8e31620736d3a7d5b78ccb92-95897ad0-1280.gif">
