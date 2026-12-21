@@ -5,7 +5,7 @@
 wip
 </p>
 
-<img align="right" width="100" src="https://i.postimg.cc/rwpnqyf4/tumblr-c1ed488f8e31620736d3a7d5b78ccb92-95897ad0-1280.gif">
+<img align="right" width="90" src="https://i.postimg.cc/rwpnqyf4/tumblr-c1ed488f8e31620736d3a7d5b78ccb92-95897ad0-1280.gif">
 
 <p align="center">
   <img width="90" src="https://i.postimg.cc/G3M5Bs6J/tumblr-e8ff2ecd101dc368d3da535992158a98-0e543957-500.webp">
