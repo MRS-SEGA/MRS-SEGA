@@ -6,6 +6,7 @@
 <p align="center"> I am usually only in the sonic area or with friends, please feel free to c+h </p>
 <p align="center"> worlds most annoying sonic and the black knight fan ♥ </p>
 <p align="center"> I am a multishipper I like most sonic ships. If you aren't comfortable with the ships I enjoy just block/ignore me. ^_^ </p>
+<p align="center"> feel free to interact🥺🥺 I love making friends im just very socially awkward </p>
 <p align="center"> profile probably looks like crap on mobile kicks stones. </p>
 
 <img align="right" width="90" src="https://i.postimg.cc/rwpnqyf4/tumblr-c1ed488f8e31620736d3a7d5b78ccb92-95897ad0-1280.gif">
