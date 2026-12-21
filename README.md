@@ -1,6 +1,7 @@
 <p align="center">
   <img width="500" src="https://i.postimg.cc/CKjGbW5g/image.png">
 </p>
+<p align="center"> 𓎢𓎠𓎟𓎠𓎡 </p>
 <p align="center"> My name is Excalibur or Lucille, though I don't mind being called other things. </p>
 <p align="center"> I am usually only in the sonic area or with friends, please feel free to c+h </p>
 <p align="center"> worlds most annoying sonic and the black knight fan ♥ </p>
